@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: client-service
+  config:
+    import: "configserver:http://localhost:8889"
+  profiles:
+    active: dev
+
+server:
+  port: 8080
+
